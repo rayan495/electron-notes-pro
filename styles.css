@@ -1,0 +1,196 @@
+body {
+  margin: 0;
+  padding: 20px;
+  background: #f7f7f7;
+  font-family: "Inter", Arial, sans-serif;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+
+:root {
+  --primary: #ff7f32;
+  --primary-dark: #e76e28;
+  --bg-light: #ffffff;
+  --bg-dark: #181818;
+  --text-dark: #222;
+  --text-light: #fff;
+}
+
+input[type="text"],
+input[type="search"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 3px rgba(255, 127, 50, 0.5);
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 6px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.15s, background 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.submit-button {
+  background: var(--primary);
+  color: white;
+  font-weight: bold;
+}
+
+.submit-button:hover {
+  background: var(--primary-dark);
+}
+
+.dark-button {
+  margin-top: 10px;
+  background: #333;
+  color: white;
+}
+.dark-button:hover {
+  background: #555;
+}
+
+.note-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.note-item {
+  background: var(--bg-light);
+  padding: 15px 18px;
+  border-radius: 10px;
+  border-left: 5px solid var(--primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.06);
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.note-item.dragging {
+  opacity: 0.4;
+}
+
+.note-item span {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.edit-button {
+  background: #e0e0e0;
+  color: #222;
+}
+.edit-button:hover {
+  background: #d0d0d0;
+}
+
+.delete-button {
+  background: #ff4f4f;
+  color: white;
+}
+.delete-button:hover {
+  background: #e34545;
+}
+
+body.dark-mode {
+  background: var(--bg-dark);
+  color: var(--text-light);
+}
+
+body.dark-mode input {
+  background: #262626;
+  color: white;
+  border: 1px solid #444;
+}
+
+body.dark-mode .note-item {
+  background: #222;
+  color: #f1f1f1;
+  border-left-color: var(--primary);
+}
+
+body.dark-mode .edit-button {
+  background: #444;
+  color: white;
+}
+
+body.dark-mode .edit-button:hover {
+  background: #555;
+}
+
+body.dark-mode .delete-button {
+  background: #ff4f4f;
+}
+
+body.dark-mode .dark-button {
+  background: #ff7f32;
+}
+.dark-mode .dark-button:hover {
+  background: var(--primary-dark);
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: var(--primary);
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.note-timestamps {
+  font-size: 0.75rem;
+  color: #555;
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.note-timestamps .created-on,
+.note-timestamps .updated-on {
+  font-style: italic;
+}
+
+.sort-container {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#sort-select {
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.pin-button {
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 4px;
+}
